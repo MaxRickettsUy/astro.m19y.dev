@@ -9,6 +9,15 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions follo
 
 ## [Unreleased]
 
+### Added
+
+- `buddies.casino` project tile on the home page.
+
+### Removed
+
+- `prsnl.site` project tile from the home page.
+- "Active" badges from every home page project tile except `buddies.casino`.
+
 ## [2026.5.29.1] — 2026-05-29
 
 ### Added
